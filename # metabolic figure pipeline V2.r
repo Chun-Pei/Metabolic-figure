@@ -44,7 +44,17 @@ METABOLITES <- c(
     "dTMP",
     "SAM",
     "SAH",
-    "Methionine"
+    "Methionine",
+    "dCTP",
+    "dTTP",
+    "dATP",
+    "dGTP",
+    "dUTP",
+    "dCMP",
+    "dTDP",
+    "dADP",
+    "dGDP",
+    "dUDP"
 )
 
 ISOTOPES <- c("M+0", "M+1", "M+2", "M+3")
